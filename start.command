@@ -30,7 +30,7 @@ if [ ! -d node_modules ]; then
   npm install
 fi
 
-PORT="${PORT:-3000}"
+PORT="${PORT:-3210}"
 
 echo ""
 echo "============================================================"

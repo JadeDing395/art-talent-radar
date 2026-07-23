@@ -26,8 +26,8 @@
 
 1. **双击 `start.command`**(首次 macOS 可能提示"未验证开发者",请右键点击它 → 选「打开」,弹窗确认即可)
 2. 首次会自动 `npm install`(约 2-3 分钟,会下载 Chrome,请耐心等)
-3. 终端窗口看到 `服务地址: http://localhost:3000` 即启动完成
-4. 浏览器打开 [http://localhost:3000](http://localhost:3000) — 会自动跳到扫描页
+3. 终端窗口看到 `服务地址: http://localhost:3210` 即启动完成
+4. 浏览器打开 [http://localhost:3210/scan](http://localhost:3210/scan)
 
 ### 首次使用
 
